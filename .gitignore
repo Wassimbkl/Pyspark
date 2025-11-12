@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+output/
+*.parquet
+*.crc
+.DS_Store
+Thumbs.db
+.env

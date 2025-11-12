@@ -1,0 +1,13 @@
+equipment,location,critical_temp,critical_vibration
+Compressor,Atlanta,85,2.2
+Compressor,Chicago,85,2.2
+Compressor,Houston,85,2.2
+Compressor,New York,85,2.2
+Compressor,San Francisco,85,2.2
+Pump,Atlanta,88,2.4
+Pump,Chicago,88,2.4
+Pump,Houston,88,2.4
+Pump,New York,88,2.4
+Pump,San Francisco,88,2.4
+Turbine,Atlanta,90,2.6
+Turbine,Chicago,90,2.6
